@@ -10,11 +10,8 @@ packages = []
 python = ">=3.8,<4.0"
 Sphinx = ">=4,<6"
 sphinx-book-theme = "^1.0.0"
-ablog = "^0.10.33.post1"
 myst-nb = "^0.17.1"
 
-
-[tool.poetry.group.dev.dependencies]
 
 [build-system]
 requires = ["poetry-core"]
