@@ -14,5 +14,5 @@ myst-nb = "^0.17.1"
 
 
 [build-system]
-requires = ["poetry-core"]
+requires = ["poetry-core>=1.4.1"]
 build-backend = "poetry.core.masonry.api"
