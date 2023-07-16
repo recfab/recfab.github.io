@@ -6,10 +6,11 @@
 # Welcome to Yael Namen's Personal Site!
 
 ```{toctree}
-:caption: 'Contents:'
+:caption: 'Topics'
 :maxdepth: 1
-
-example
+:glob:
+*/index
+*
 ```
 
 # Indices and tables
