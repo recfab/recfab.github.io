@@ -1,6 +1,10 @@
 # Rust (Programming Language)
 
+```{index} ! single: Programming Language; Rust
+```
+
 ```{toctree}
+:caption: Sub-topics
 :glob:
 *
 ```
