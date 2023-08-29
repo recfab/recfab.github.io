@@ -27,7 +27,7 @@ pages:
   stage: deploy
   image: busybox:latest
   script:
-    - mv _build/dirhtml public
+    - mv build/dirhtml public
   artifacts:
     paths:
       - public
