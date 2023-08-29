@@ -1,0 +1,35 @@
+stages:
+  - build
+  - deploy
+
+build:
+  stage: build
+  image: python:3.8-alpine
+  script:
+    - apk update
+    - apk add python3-dev
+      gcc
+      libffi-dev
+      libc-dev
+      make
+    - python -m venv .venv
+    - source .venv/bin/activate
+    - python -m pip install --upgrade pip
+    - pip install sphinx
+    - pip install sphinx-book-theme
+    - pip install myst-nb
+    - make dirhtml
+  artifacts:
+    paths:
+      - build/
+
+pages:
+  stage: deploy
+  image: busybox:latest
+  script:
+    - mv _build/dirhtml public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
