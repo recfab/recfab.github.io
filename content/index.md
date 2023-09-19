@@ -7,7 +7,7 @@
 
 ```{toctree}
 :caption: 'Topics'
-:maxdepth: 1
+:titlesonly:
 :glob:
 */index
 *
@@ -18,3 +18,4 @@
 - {ref}`genindex`
 <!-- - {ref}`modindex` -->
 - {ref}`search`
+

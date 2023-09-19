@@ -6,6 +6,7 @@
 ```{toctree}
 :caption: Sub-topics
 :glob:
+:titlesonly:
 *
 ```
 
@@ -25,8 +26,6 @@ Rust has at least 3 markers that can be used in format strings to format the arg
 - `"{:#?}"`
 
  - [ ] I remember vaguely reading about the difference in the rustbook. Try to find it and update this note.
-
-- [[Rust - Numeric Types]]
 
 - [ ] Read 📚 Easy Rust
 - [ ] Read 📚 Rust Book

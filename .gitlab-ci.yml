@@ -16,8 +16,8 @@ build:
     - source .venv/bin/activate
     - python -m pip install --upgrade pip
     - pip install sphinx
+    - pip install myst-parser
     - pip install sphinx-book-theme
-    - pip install myst-nb
     - make dirhtml
   artifacts:
     paths:
