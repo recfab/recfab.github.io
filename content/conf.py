@@ -7,8 +7,8 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = "recfab.net"
-copyright = '2023, Yael Namen'
-author = 'Yael Namen'
+copyright = '2023, recfab.net'
+author = 'recfab'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
