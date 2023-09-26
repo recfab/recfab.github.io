@@ -18,7 +18,7 @@ build:
     - pip install sphinx
     - pip install myst-parser
     - pip install sphinx-book-theme
-    - make dirhtml
+    - make html
   artifacts:
     paths:
       - build/
