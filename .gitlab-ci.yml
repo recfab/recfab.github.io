@@ -4,21 +4,10 @@ stages:
 
 build:
   stage: build
-  image: python:3.8-alpine
+  image: node:18.20-alpine
   script:
-    - apk update
-    - apk add python3-dev
-      gcc
-      libffi-dev
-      libc-dev
-      make
-    - python -m venv .venv
-    - source .venv/bin/activate
-    - python -m pip install --upgrade pip
-    - pip install sphinx
-    - pip install myst-parser
-    - pip install sphinx-book-theme
-    - make html
+    - npm ci
+    - npm run build
   artifacts:
     paths:
       - build/
@@ -27,7 +16,7 @@ pages:
   stage: deploy
   image: busybox:latest
   script:
-    - mv build/dirhtml public
+    - mv build public
   artifacts:
     paths:
       - public

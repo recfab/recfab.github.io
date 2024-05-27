@@ -1,16 +1,41 @@
-# Personal Site
+# Website
 
-Code and docs for my personal site
+This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
-## Ideas, planning, whatever
+### Installation
 
-- format: online magazine
-  - for example, each month would be an "issue"
-  - it might be more effort than it's worth, but it would be cool to have separate "dressing" per issue. I don't know if that's the right word, but essentially how each issue of a magazine will have distinct graphic design.
-    - although, thinking about it, that's mostly about the cover.
-    - technically, each issue is going to be typeset individually, but that's not the aspect of the "online magazine" idea that I care about.
-- post: s3 global name cache
-- post: s3 pre-signed urls
-- KISS I am choosing not to worry about bit rot of Jupyter notebooks right now
-  - Theoretically, given enough time and enough posts, keeping those posts up to date could be a source of toil
-  - Practically, I'm just starting and have no content. I don't even know if I'm going to use notebooks.
+```
+$ yarn
+```
+
+### Local Development
+
+```
+$ yarn start
+```
+
+This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+
+### Build
+
+```
+$ yarn build
+```
+
+This command generates static content into the `build` directory and can be served using any static contents hosting service.
+
+### Deployment
+
+Using SSH:
+
+```
+$ USE_SSH=true yarn deploy
+```
+
+Not using SSH:
+
+```
+$ GIT_USER=<Your GitHub username> yarn deploy
+```
+
+If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
