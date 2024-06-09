@@ -3,7 +3,6 @@ title: How to ensure front matter exists in Markdown files
 date: 2024-06-08T20:47:00-07:00
 ---
 YQ supports operating and transforming YAML front matter via the [--front-matter](https://mikefarah.gitbook.io/yq/usage/front-matter) flag.
-Unfortunately, it doesn't work properly for files that do not already have front matter.
 
 For example, when using a file that has front matter, yq can extract the YAML correctly:
 
