@@ -3,7 +3,7 @@ title: "Issues with using subtrees in my notes"
 authors: ['recfab']
 created_at: 2024-07-15T22:10:00-07:00
 tags:
-  - My notes
+  - my-notes
 ---
 I manage my notes with Obsidian and store them in git.
 I have some notes that I share between home and work, and others that I only access via personal devices.

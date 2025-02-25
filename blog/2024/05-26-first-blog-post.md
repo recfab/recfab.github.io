@@ -5,6 +5,8 @@ authors: recfab
 
 I have been meaning to create a blog for a while, but I keep procrastinating--usually by overthinking which technology to use.
 
+<!-- truncate -->
+
 I had planned to use Sphinx for this site.
 I like it a lot as a documentation system, but didn't like the how the blogging plugin worked (also for "overthinking" reasons).
 
