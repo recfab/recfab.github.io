@@ -12,7 +12,7 @@ This post describes how to do that using [yq](https://mikefarah.gitbook.io/yq).
 
 :::note
 YQ may behave unexpectedly on markdown files that do not have any front matter defined.
-See [How to ensure front matter exists in Markdown files](/blog/2024/06-08-ensure-markdown-frontmatter-exists/index.md) for a description of the problem and how to solve it.
+See [How to ensure front matter exists in Markdown files](/blog/2024/06/08-ensure-markdown-frontmatter-exists/index.md) for a description of the problem and how to solve it.
 :::
 
 ## The `--front-matter` flag
