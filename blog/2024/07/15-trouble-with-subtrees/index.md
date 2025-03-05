@@ -1,6 +1,5 @@
 ---
 title: "Issues with using subtrees in my notes"
-authors: ['recfab']
 created_at: 2024-07-15T22:10:00-07:00
 tags:
   - my-notes

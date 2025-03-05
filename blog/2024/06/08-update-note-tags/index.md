@@ -1,6 +1,5 @@
 ---
 title: "How to bulk add tags to markdown frontmatter with YQ"
-authors: 'recfab'
 date: 2024-06-08T21:30:00-07:00
 ---
 
