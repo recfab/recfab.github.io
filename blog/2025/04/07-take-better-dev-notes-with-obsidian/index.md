@@ -142,11 +142,11 @@ Open the settings for the Backlinks plugin, and toggle on the setting "Show back
 
 The Random Note is not enabled by default, so enabled it under "Core Plugins"
 
-![[obsidian-settings-random-note-plugin.png)
+![](obsidian-settings-random-note-plugin.png)
 
 The are no additional settings. This will add a die icon to the left sidebar that when clicked will open a random note in your vault.
 
-![[obsidian-random-button.png)
+![](obsidian-random-button.png)
 
 ### Daily Notes Workflow
 
