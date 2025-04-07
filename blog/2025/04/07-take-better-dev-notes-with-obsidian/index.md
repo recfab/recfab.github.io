@@ -155,7 +155,7 @@ Oftentimes, knowing roughly when you took a note can help you find it later. Dai
 
 #### Daily Notes
 
-Using a single note per day saves you the hassle of figuring out where to put a note: it goes in the daily note, always
+Using a single note per day saves you the hassle of figuring out where to put a note: it goes in the daily note, always.
 Put everything in your daily note: meeting minutes, dev logs for your current ticket, your thoughts on articles you read that day, miscellaneous tasks, whatever.
 Separate the topics with headings, or bullet lists, or horizontal rules or whatever feels natural.
 
