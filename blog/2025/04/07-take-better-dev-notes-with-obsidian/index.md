@@ -123,7 +123,7 @@ We are also going to keep the folder structure simple, with just two folders `Jo
 #### Daily Notes Core Plugin
 
 The Daily Notes core plugin makes creating daily note trivial.
-It is enabled by default
+It is enabled by default.
 Open settings for the plugin and set "Date Format" to `YYYY/YYYY-MM-DD` and "New File Location" to `Journals`.
 
 ![](obsidian-settings-daily-notes-plugin.png)
@@ -151,7 +151,7 @@ The are no additional settings. This will add a die icon to the left sidebar tha
 ### Daily Notes Workflow
 
 This workflow is based primarily around taking one note per day, and extracting additional notes as needed.
-Oftentimes, knowing roughly when you took a note can help you find it later. Daily notes a simple way to achieve that.
+Oftentimes, knowing roughly when you took a note can help you find it later. Daily notes are a simple way to achieve that.
 
 #### Daily Notes
 
@@ -161,7 +161,7 @@ Separate the topics with headings, or bullet lists, or horizontal rules or whate
 
 #### Extracting new notes
 
-You can leave these notes in the daily notes, but eventually you will find yourself referring to the same note, or have your notes on a topic spread across multiple daily notes that you want to consolidate.
+You can leave these notes in the daily notes for some time, but eventually you will find yourself referring to the same note, or have your notes on a topic spread across multiple daily notes that you want to consolidate.
 At that point, extract that section into their own note under the `Pages` folder, and leave behind a link to that note in any daily notes you sourced it from.
 That way you can still find it by the date you took, but can also find it by name
 
@@ -170,7 +170,7 @@ That way you can still find it by the date you took, but can also find it by nam
 Occasionally, you should perform maintenance on your notes in the form of a periodic review.
 This could be in the form of a weekly review that you stick on your calendar, or more ad hoc, like occasionally clicking the "Random Note" button when the mood strikes you.
 
-While reviewing a note, there are few things to consider.
+While reviewing a note, there are few things to consider:
 - **Are there any notes you want to link to from this note, or vice versa?** Use the Backlinks (especially the Unlinked Mentions section) to help here.
 - **Do you still understand the note?** A common piece of advice for ensuring you understand a concept is to explain it to someone else, because it will expose the gaps in your knowledge. In this case, that someone else is "you in 6 months".
 - **Are there passages that stand out as important?** That would jog your memory when you see this note again? Add `... **bold** ...` or `... ==highlight== ...` to make them standout.
