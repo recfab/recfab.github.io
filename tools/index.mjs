@@ -14,7 +14,7 @@ program
   .argument("<title>", "the title of the new post")
   .action((title, options) => {
     const slug = _.kebabCase(title);
-    const folderName = `./blog/9999-12-31/${slug}/index.md`;
+    const folderName = `./blog/9999-12-31/${slug}`;
     const fileName = join(folderName, "index.md");
     const content = `---
 draft: true
