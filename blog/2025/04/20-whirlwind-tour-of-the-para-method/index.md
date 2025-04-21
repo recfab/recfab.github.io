@@ -1,5 +1,7 @@
 ---
 title: A whirlwind tour of the PARA Method
+tags:
+- pkm
 ---
 
 I have been using a version of the PARA method for a few years now. It is what has worked better for my brain than other methods.
@@ -62,7 +64,7 @@ The term "Archives" might be a misnomer. For me, it conjured images of old newsp
 ### Consistent structure across platforms.
 
 You should maintain the same structure in all platforms, but **only create the folders you need.**
-For example, I you use Obsidian for the bulk of your notes but you also keep some files for one of your project folders on Google Drive, then Google Drive should have that one project folder, but not the others.
+For example, if you use Obsidian for the bulk of your notes but you also keep some files for one of your project folders on Google Drive, then Google Drive should have that one project folder, but not the others.
 
 ### Maintenance
 

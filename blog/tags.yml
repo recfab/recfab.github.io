@@ -6,4 +6,9 @@ fallout-hacking-buddy:
 my-notes:
   label: My Notes
   permalink: /my-notes
-  description: My Notes System
+  description: My own notes and Personal Knowledge Management
+
+pkm:
+  label: Personal Knowledge Management
+  permalink: /pkm
+  description: About PKM in general
