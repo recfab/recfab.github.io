@@ -12,3 +12,8 @@ pkm:
   label: Personal Knowledge Management
   permalink: /pkm
   description: About PKM in general
+
+obsidian-md:
+  label: Obsidian.md
+  permalink: obsidian-md
+  description: About Obsidian.md, the software.
