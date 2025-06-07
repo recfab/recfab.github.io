@@ -3,25 +3,26 @@ title: "Prototype: Fallout hacking buddy"
 description: A tool to help solve the hacking minigames in Fallout
 tags: [fallout-hacking-buddy]
 ---
-import FalloutHackingHelper from './fhb-prototype.tsx'
+
+import FalloutHackingHelper from "./fhb-prototype.tsx";
 
 export const candidates = [
-  'pouring',
-  'running',
-  'missing',
-  'winding',
-  'lending',
-  'carries',
-  'version',
-  'showing',
-  'massive',
-  'reading',
-  'meeting',
-  'trinity',
-  'leaving',
-  'holding',
-  'sending',
-]
+  "pouring",
+  "running",
+  "missing",
+  "winding",
+  "lending",
+  "carries",
+  "version",
+  "showing",
+  "massive",
+  "reading",
+  "meeting",
+  "trinity",
+  "leaving",
+  "holding",
+  "sending",
+];
 
 _Fallout_ is one of my favorite game series.
 The hacking minigame isn't bad, but there is a lot of it, so it can get tedious.
@@ -34,7 +35,7 @@ The "perfect" version of this tool would be the following:
 - When I make a guess in the game, I enter the "Likeness" reported by the game, into the tool
 - The tool would then analyze what we know so far, and automatically eliminate certain candidates
 
-The main thing I care about _right now_ is the logic to iteratively eliminate candiates.
+The main thing I care about _right now_ is the logic to iteratively eliminate candidates.
 
 {/* truncate */}
 
@@ -47,7 +48,7 @@ The goal of the minigame is to find the correct **password** to unlock the termi
 
 You are given a list of possible passwords (all of the same length) and a set number of turns to find the correct one.
 On each turn, you choose a possible password and the game responds with how many of the letters are correct. (Some games respond with something like "1 / 7 correct", and others say "Likeness = 1", but the meaning is the same.)
-You use this information to elimate candidates, and deduce the correct password.
+You use this information to eliminate candidates, and deduce the correct password.
 
 ## Developing the prototype
 
@@ -82,9 +83,10 @@ I plan to use these "masks" to automatically eliminate other candidates. I will 
 
 ## The Prototype itself
 
-<FalloutHackingHelper id='fallouthackinghelper'
+<FalloutHackingHelper
+  id="fallouthackinghelper"
   initialCorrectPassword={candidates[4]}
-  initialCandidatesInput={candidates.join('\n')}
+  initialCandidatesInput={candidates.join("\n")}
 />
 
 ## Reference

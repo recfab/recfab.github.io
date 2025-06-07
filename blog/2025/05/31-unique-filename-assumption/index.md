@@ -3,6 +3,8 @@ title: Obsidian assumes your note names are unique
 aliases:
   - Unique Filename Assumption
 date: 2025-05-31
+tags:
+  - obsidian-md
 ---
 # Obsidian assumes your note names are unique
 
