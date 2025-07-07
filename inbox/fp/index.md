@@ -1,6 +1,0 @@
-# Functional Programming
-
-```{toctree}
-:glob:
-*
-```

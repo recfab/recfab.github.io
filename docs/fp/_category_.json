@@ -1,0 +1,8 @@
+{
+  "label": "Functional Programming",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Functional programming concepts."
+  }
+}

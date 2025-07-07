@@ -72,13 +72,13 @@ const config: Config = {
         src: "img/logo.svg",
       },
       items: [
-        // {
-        //   type: 'docSidebar',
-        //   sidebarId: 'tutorialSidebar',
-        //   position: 'left',
-        //   label: 'Notes',
-        // },
         { to: "/blog", label: "Blog", position: "left" },
+        {
+          type: "docSidebar",
+          sidebarId: "tutorialSidebar",
+          position: "left",
+          label: "Docs",
+        },
         {
           href: "https://gitlab.com/recfab",
           label: "GitLab",

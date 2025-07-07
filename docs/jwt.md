@@ -20,6 +20,6 @@
 
 ## References
 
-- <https://jwt.io>
+- [jwt.io](https://jwt.io)
 - [JSON Web Token Claims](https://auth0.com/docs/secure/tokens/json-web-tokens/json-web-token-claims) in the `auth0` docs
 - [List of registered claims](https://www.iana.org/assignments/jwt/jwt.xhtml#claims) on _iana.org_
