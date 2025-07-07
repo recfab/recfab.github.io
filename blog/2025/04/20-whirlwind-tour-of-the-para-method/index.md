@@ -1,7 +1,7 @@
 ---
 title: A whirlwind tour of the PARA Method
 tags:
-- pkm
+- PKM
 ---
 
 I have been using a version of the PARA method for a few years now. It is what has worked better for my brain than other methods.

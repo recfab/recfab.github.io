@@ -8,12 +8,12 @@ MyNotes:
   permalink: /my-notes
   description: My own notes and Personal Knowledge Management
 
-pkm:
+PKM:
   label: Personal Knowledge Management
   permalink: /pkm
-  description: About PKM in general
+  description: About Personal Knowledge Management in general
 
-obsidian-md:
+ObsidianMd:
   label: Obsidian.md
-  permalink: obsidian-md
+  permalink: /obsidian-md
   description: About Obsidian.md, the software.

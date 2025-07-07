@@ -1,8 +1,8 @@
 ---
 title: Take better developer notes with Obsidian.md
 tags:
-- pkm
-- obsidian-md
+- PKM
+- ObsidianMd
 ---
 
 This post is for software developers who don't currently think much about their notes.

@@ -1,6 +1,8 @@
 ---
 title: "How to bulk add tags to markdown frontmatter with YQ"
 date: 2024-06-08T21:30:00-07:00
+tags:
+- yq
 ---
 
 I keep my notes in markdown format, with tags stored in frontmatter.

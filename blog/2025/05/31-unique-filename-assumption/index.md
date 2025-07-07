@@ -4,7 +4,7 @@ aliases:
   - Unique Filename Assumption
 date: 2025-05-31
 tags:
-  - obsidian-md
+  - ObsidianMd
 ---
 # Obsidian assumes your note names are unique
 
