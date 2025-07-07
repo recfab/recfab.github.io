@@ -17,3 +17,8 @@ ObsidianMd:
   label: Obsidian.md
   permalink: /obsidian-md
   description: About Obsidian.md, the software.
+
+yq:
+  label: yq
+  permalink: /yq
+  description: YQ, the yaml query tool
