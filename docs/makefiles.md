@@ -1,6 +1,6 @@
 # Makefiles
 
-- use {ref}`bash:unofficial-strict-mode`
+- use (ref)`bash:unofficial-strict-mode`
 - The most important variables are:
   - `$@` - the name of the target
   - `@<` - the name of the first prerequisite

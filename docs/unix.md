@@ -10,12 +10,12 @@
 
 ## Predefined Environment variables
 
-:::{envvar} EDITOR
+:::(envvar) EDITOR
 
 - Value must be an editor application that can be used from the command line
 :::
 
-:::{envvar} PATH
+:::(envvar) PATH
 :::
 
 ## External Links
