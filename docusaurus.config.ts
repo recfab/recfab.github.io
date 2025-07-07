@@ -75,12 +75,14 @@ const config: Config = {
       },
       items: [
         { to: "/blog", label: "Blog", position: "left" },
+        { to: "/blog/tags", label: "Tags (Blog)", position: "left" },
         {
           type: "docSidebar",
-          sidebarId: "tutorialSidebar",
+          sidebarId: "docsSidebar",
           position: "left",
           label: "Docs",
         },
+        { to: "/docs/tags", label: "Tags (Docs)", position: "left" },
         {
           href: "https://gitlab.com/recfab",
           label: "GitLab",
