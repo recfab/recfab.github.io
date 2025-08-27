@@ -22,3 +22,8 @@ yq:
   label: yq
   permalink: /yq
   description: YQ, the yaml query tool
+
+GenAI:
+  label: Generative AI
+  permalink: genai
+  description: LLMs and such
