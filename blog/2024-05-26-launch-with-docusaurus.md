@@ -1,6 +1,4 @@
----
-title: First Blog Post
----
+# Launch with Docusaurus
 
 I have been meaning to create a blog for a while, but I keep procrastinating--usually by overthinking which technology to use.
 
