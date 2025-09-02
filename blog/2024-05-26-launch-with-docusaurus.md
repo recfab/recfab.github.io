@@ -1,3 +1,6 @@
+---
+foo: first-blog-post
+---
 # Launch with Docusaurus
 
 I have been meaning to create a blog for a while, but I keep procrastinating--usually by overthinking which technology to use.
@@ -15,3 +18,4 @@ I've missed fullstack and especially frontend work.
 
 With its MDX support, [Docusaurus.io](https://docusaurus.io/docs) seems like a good fit.
 So that's what I'm using.
+
