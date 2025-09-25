@@ -4,7 +4,7 @@ ticket: INFRA-1525
 # Construction of a User Story
 
 :::info
-This post is a real ticket at $DAYJOB, for an application used for running small, in-person collectable card game competitions.
+The example in this post is a real ticket at $DAYJOB, for an application used for running small, in-person collectable card game competitions.
 I have edited it to remove proprietary and/or extraneous information, but it is otherwise unchanged.
 :::
 
