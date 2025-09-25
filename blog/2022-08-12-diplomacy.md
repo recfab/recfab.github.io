@@ -6,7 +6,7 @@ A coworker relayed this definition of diplomacy:
 
 This is a variation of a common quote, typically misattributed to Winston Churchill.[^1]
 
-[^1]: <https://quoteinvestigator.com/2018/04/03/diplomat/>
+[^1]: https://quoteinvestigator.com/2018/04/03/diplomat/
 
 The earliest version was posted anonymously to the "St. Louis Star-Times" in 1937.[^2]
 
