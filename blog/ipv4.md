@@ -1,3 +1,7 @@
+---
+date: 2024-05-27
+---
+
 # IPv4
 
 - allows for 2^32^ addresses (~4.3 billion)
@@ -41,4 +45,4 @@
 
 ## External Links
 
-- <https://www.paessler.com/it-explained/ip-address>
+- [Paessler IT Explained - IP Address](https://www.paessler.com/it-explained/ip-address)
