@@ -18,6 +18,11 @@ ObsidianMd:
   permalink: /obsidian-md
   description: About Obsidian.md, the software.
 
+ObsidianMd/CommunityPlugins:
+  label: Obsidian.md Community Plugins
+  permalink: /obsidian-md-community-plugins
+  description: Notes about various Obsidian.md community plugins
+
 yq:
   label: yq
   permalink: /yq
