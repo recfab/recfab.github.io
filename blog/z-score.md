@@ -9,7 +9,7 @@ date: 2023-07-15
 - a z-score is not interpretable without context
 - equal to the number of standard deviations of difference between a data point and the mean
 
-:::{seealso}
+:::INFO see also
 - [Standard Score](https://en.wikipedia.org/wiki/Standard_score) on _Wikipedia_
 :::
 

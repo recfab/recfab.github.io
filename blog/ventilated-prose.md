@@ -1,11 +1,11 @@
 ---
 date: 2023-07-15
+title: Ventilated Prose
 ---
-# Ventilated Prose
 
 - a.k.a. Semantic Linefeeds
 - put each sentence on own line
-- works well with source control e.g. {doc}`git`
+- works well with source control e.g. [git](./git.md)
 - easy to move sentences around
 - originally described by Buckminster Fuller in the 1930s
 
