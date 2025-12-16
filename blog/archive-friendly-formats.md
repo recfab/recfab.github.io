@@ -1,3 +1,6 @@
+---
+date: 2023-07-15
+---
 # Archive Friendly Formats
 
 ## Plain text and derivative formats

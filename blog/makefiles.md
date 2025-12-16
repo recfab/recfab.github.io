@@ -1,3 +1,6 @@
+---
+date: 2023-07-15
+---
 # Makefiles
 
 - use (ref)`bash:unofficial-strict-mode`

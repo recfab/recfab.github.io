@@ -1,4 +1,7 @@
-# F&sharp;
+---
+date: 2023-07-15
+title: F#
+---
 
 ## Syntax
 
@@ -33,4 +36,4 @@ type MyRecord =
 
 ## References
 
-* _Records (F#)_ in "F# Guide" <https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/records>
+* [Records (F#)_ in "F# Guide"](https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/records)

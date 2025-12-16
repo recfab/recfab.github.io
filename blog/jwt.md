@@ -1,3 +1,6 @@
+---
+date: 2023-07-28
+---
 # JSON Web Tokens (JWT)
 
 ## Structure

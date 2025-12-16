@@ -33,13 +33,14 @@ const config: Config = {
     [
       "classic",
       {
-        docs: {
-          sidebarPath: "./sidebars.ts",
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          // editUrl:
-          //   'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-        },
+        // docs: {
+        //   sidebarPath: "./sidebars.ts",
+        //   // Please change this to your repo.
+        //   // Remove this to remove the "edit this page" links.
+        //   // editUrl:
+        //   //   'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+        // },
+        docs: false,
         blog: {
           blogSidebarTitle: "All posts",
           blogSidebarCount: "ALL",
@@ -75,13 +76,13 @@ const config: Config = {
       },
       items: [
         { to: "/blog", label: "Blog", position: "left" },
-        { to: "/blog/tags", label: "Tags (Blog)", position: "left" },
-        {
-          type: "docSidebar",
-          sidebarId: "docsSidebar",
-          position: "left",
-          label: "Docs",
-        },
+        { to: "/blog/tags", label: "Tags", position: "left" },
+        // {
+        //   type: "docSidebar",
+        //   sidebarId: "docsSidebar",
+        //   position: "left",
+        //   label: "Docs",
+        // },
         // { to: "/docs/tags", label: "Tags (Docs)", position: "left" },
         {
           href: "https://gitlab.com/recfab",

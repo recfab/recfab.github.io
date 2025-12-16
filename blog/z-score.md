@@ -1,3 +1,6 @@
+---
+date: 2023-07-15
+---
 # Z-Score
 
 :a.k.a.: Standard Score
@@ -12,9 +15,11 @@
 
 ## Formula
 
+```math
 $$
 Z = \frac{x-\mu}{\sigma}
 $$
+```
 
 - $Z$ = standard score
 - $x$ = observed value

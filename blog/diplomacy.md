@@ -1,3 +1,7 @@
+---
+date: 2022-08-12
+---
+
 # Diplomacy
 
 A coworker relayed this definition of diplomacy:

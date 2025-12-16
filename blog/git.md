@@ -1,3 +1,6 @@
+---
+date: 2023-07-15
+---
 # Git
 
 ## Environment variables
@@ -22,4 +25,4 @@ Diff two branches
 
 ## External Links
 
-- official site: <https://git-scm.com/>
+- [official site](https://git-scm.com/)

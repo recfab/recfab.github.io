@@ -1,3 +1,6 @@
+---
+date: 2023-07-15
+---
 # Functor
 
 Represents a mapping between categories

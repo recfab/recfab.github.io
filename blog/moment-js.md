@@ -1,3 +1,6 @@
+---
+date: 2025-07-06
+---
 # Moment.js
 
 - Moment.js is a JavaScript DateTime library

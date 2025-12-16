@@ -1,3 +1,6 @@
+---
+date: 2023-07-15
+---
 # Combinator
 
 - A combinator is any function which only depends on its inputs[^1]
