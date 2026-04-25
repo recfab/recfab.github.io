@@ -1,6 +1,0 @@
-# Laws & Regulations
-
-```{toctree}
-:glob:
-*
-```
