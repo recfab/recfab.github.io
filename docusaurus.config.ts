@@ -85,8 +85,8 @@ const config: Config = {
         // },
         // { to: "/docs/tags", label: "Tags (Docs)", position: "left" },
         {
-          href: "https://gitlab.com/recfab",
-          label: "GitLab",
+          href: "https://github.com/recfab",
+          label: "GitHub",
           position: "right",
         },
       ],
